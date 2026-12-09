@@ -1,6 +1,6 @@
 {
   "startDate": "2026-08-07",
-  "dayCount": 41,
+  "dayCount": 42,
   "kr": {
     "cash": 34824060,
     "positions": [],
@@ -102,26 +102,10 @@
     "cutoffDate": null
   },
   "us": {
-    "cashUsd": 2949.454088339874,
+    "cashUsd": 2194.765923221539,
     "startCapitalUsd": 35209.285073575455,
     "fxRateAtStart": 1420.0799560546875,
     "positions": [
-      {
-        "ticker": "BDX",
-        "name": "Becton Dickinson",
-        "market": "US",
-        "system": "S1",
-        "units": [
-          {
-            "entryDate": "2026-08-07",
-            "entryPrice": 177.07000732421875,
-            "shares": 78,
-            "nAtEntry": 4.4749087413648345
-          }
-        ],
-        "stopPrice": 168.1201898414891,
-        "nextAddPrice": 179.30746169490118
-      },
       {
         "ticker": "APP",
         "name": "Applovin Corp",
@@ -139,13 +123,41 @@
             "entryPrice": 365.29242462959195,
             "shares": 16,
             "nAtEntry": 21.084560712728972
+          },
+          {
+            "entryDate": "2026-12-09",
+            "entryPrice": 375.8347049859564,
+            "shares": 14,
+            "nAtEntry": 24.385156385858075
+          },
+          {
+            "entryDate": "2026-12-09",
+            "entryPrice": 388.02728317888545,
+            "shares": 14,
+            "nAtEntry": 24.385156385858075
           }
         ],
-        "stopPrice": 323.123303204134,
-        "nextAddPrice": 375.8347049859564
+        "stopPrice": 339.2569704071693,
+        "nextAddPrice": 400.2198613718145
+      },
+      {
+        "ticker": "AXON",
+        "name": "Axon Enterprise, Inc. Common Stock",
+        "market": "US",
+        "system": "S1",
+        "units": [
+          {
+            "entryDate": "2026-12-09",
+            "entryPrice": 409.8999938964844,
+            "shares": 16,
+            "nAtEntry": 21.593044070172546
+          }
+        ],
+        "stopPrice": 366.7139057561393,
+        "nextAddPrice": 420.6965159315707
       }
     ],
-    "realizedPnl": -5837.79150390625,
+    "realizedPnl": -3151.4725036621094,
     "trades": [
       {
         "ticker": "INSM",
@@ -211,6 +223,19 @@
         "exitPrice": 348.29,
         "pnl": -148.39,
         "shares": 19
+      },
+      {
+        "ticker": "BDX",
+        "name": "Becton Dickinson",
+        "market": "US",
+        "system": "S1",
+        "entryDate": "2026-08-07",
+        "unitsUsed": 1,
+        "avgEntryPrice": 177.07,
+        "exitDate": "2026-12-09",
+        "exitPrice": 211.51,
+        "pnl": 2686.32,
+        "shares": 78
       }
     ]
   }
