@@ -19,7 +19,12 @@
 
 const fs = require('fs');
 const path = require('path');
-const krSource = require('../lib/krSource');
+// ⚠️ 2026-12-11: 이 스크립트가 실행되는 클라우드 세션은 네트워크 정책상 finance.naver.com에
+// 직접 접속할 수 없어(403 차단) krSource.js를 그대로 쓰면 KR 스캔이 매일 "빈 종목리스트"로
+// 조용히 끝나버림(lib/krSource.js의 res.ok 체크로 이제는 에러로 던져지긴 하지만, 그래도
+// 이 환경에선 애초에 데이터를 못 가져옴). 대신 이미 배포된 Railway 앱의 /api/raw/kr/*를
+// 경유하는 lib/krSourceRemote.js를 사용함 - Railway는 저 네트워크 제약이 없어서 정상 동작.
+const krSource = require('../lib/krSourceRemote');
 const usSource = require('../lib/usSource');
 const { CONFIG, computeNSeries, donchianHigh, donchianLow, passesLiquidity } = require('../lib/turtleIndicators');
 const { runBatched } = require('../lib/batch');

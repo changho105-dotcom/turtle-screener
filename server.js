@@ -292,6 +292,48 @@ app.get('/api/systems', (req, res) => {
 });
 
 /**
+ * KR 원시 데이터 패스스루 (가공 없이 그대로 반환).
+ * - 용도: paper_trade/daily_update.js가 실행되는 클라우드 세션은 네트워크 정책상
+ *   finance.naver.com에 직접 접속할 수 없어서(2026-12-11 발견), 이미 배포된 이 서버를
+ *   경유해 krSource를 대신 호출하게 함(krSourceRemote.js 참고). Railway는 저 제약이
+ *   없어서 krSource.js가 여기서는 정상 동작함.
+ */
+app.get('/api/raw/kr/list', async (req, res) => {
+  const sosok = Number(req.query.sosok);
+  const pages = Number(req.query.pages || 4);
+  if (sosok !== 0 && sosok !== 1) {
+    return res.status(400).json({ error: 'sosok 쿼리 파라미터는 0(코스피) 또는 1(코스닥)이어야 합니다' });
+  }
+  const cacheKey = `raw_kr_list_${sosok}_${pages}`;
+  const cached = cache.get(cacheKey);
+  if (cached) return res.json(cached);
+  try {
+    const list = await krSource.fetchStockList(sosok, pages);
+    cache.set(cacheKey, list, 60 * 10);
+    res.json(list);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.get('/api/raw/kr/ohlcv/:ticker', async (req, res) => {
+  const { ticker } = req.params;
+  const since = req.query.since || undefined;
+  const cacheKey = `raw_kr_ohlcv_${ticker}_${since || 'default'}`;
+  const cached = cache.get(cacheKey);
+  if (cached) return res.json(cached);
+  try {
+    const ohlcv = since ? await krSource.fetchOHLCV(ticker, since) : await krSource.fetchOHLCV(ticker);
+    cache.set(cacheKey, ohlcv, 60 * 10);
+    res.json(ohlcv);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+/**
  * 실전 가상매매(paper trading) 트래커 현황 - paper_trade/daily_update.js가 로컬에서 실행되어
  * state.json/log.md를 갱신하고 GitHub에 push하면, 배포본이 재빌드되면서 최신 상태를 보여줌.
  */
