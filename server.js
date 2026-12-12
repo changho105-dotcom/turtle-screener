@@ -317,6 +317,21 @@ app.get('/api/raw/kr/list', async (req, res) => {
   }
 });
 
+// TEMP DEBUG - sise_market_sum.naver 파싱 결과 0개 원인 진단용, 확인 후 제거할 것
+app.get('/api/raw/kr/debug-html', async (req, res) => {
+  try {
+    const fetch = require('./lib/proxySetup');
+    const url = `https://finance.naver.com/sise/sise_market_sum.naver?sosok=0&page=1`;
+    const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' } });
+    const iconv = require('iconv-lite');
+    const buf = await r.buffer();
+    const html = iconv.decode(buf, 'euc-kr');
+    res.json({ status: r.status, len: html.length, hasType2: html.includes('type_2'), hasTltle: html.includes('tltle'), snippet: html.slice(0, 3000) });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
 app.get('/api/raw/kr/ohlcv/:ticker', async (req, res) => {
   const { ticker } = req.params;
   const since = req.query.since || undefined;
