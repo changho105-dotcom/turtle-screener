@@ -1,9 +1,90 @@
 {
   "startDate": "2026-08-07",
-  "dayCount": 44,
+  "dayCount": 45,
   "kr": {
-    "cash": 34824060,
-    "positions": [],
+    "cash": 53830,
+    "positions": [
+      {
+        "ticker": "160190",
+        "name": "하이젠알앤엠",
+        "market": "KOSDAQ",
+        "system": "S1",
+        "units": [
+          {
+            "entryDate": "2026-12-12",
+            "entryPrice": 30600,
+            "shares": 217,
+            "nAtEntry": 2300.362288601926
+          }
+        ],
+        "stopPrice": 25999.27542279615,
+        "nextAddPrice": 31750.181144300965
+      },
+      {
+        "ticker": "448900",
+        "name": "한국피아이엠",
+        "market": "KOSDAQ",
+        "system": "S1",
+        "units": [
+          {
+            "entryDate": "2026-12-12",
+            "entryPrice": 84500,
+            "shares": 75,
+            "nAtEntry": 6597.3465293192085
+          }
+        ],
+        "stopPrice": 71305.30694136159,
+        "nextAddPrice": 87798.6732646596
+      },
+      {
+        "ticker": "448900",
+        "name": "한국피아이엠",
+        "market": "KOSDAQ",
+        "system": "S2",
+        "units": [
+          {
+            "entryDate": "2026-12-12",
+            "entryPrice": 84500,
+            "shares": 75,
+            "nAtEntry": 6597.3465293192085
+          }
+        ],
+        "stopPrice": 71305.30694136159,
+        "nextAddPrice": 87798.6732646596
+      },
+      {
+        "ticker": "060250",
+        "name": "NHN KCP",
+        "market": "KOSDAQ",
+        "system": "S1",
+        "units": [
+          {
+            "entryDate": "2026-12-12",
+            "entryPrice": 15110,
+            "shares": 588,
+            "nAtEntry": 849.9711361512924
+          }
+        ],
+        "stopPrice": 13410.057727697415,
+        "nextAddPrice": 15534.985568075646
+      },
+      {
+        "ticker": "348340",
+        "name": "뉴로메카",
+        "market": "KOSDAQ",
+        "system": "S1",
+        "units": [
+          {
+            "entryDate": "2026-12-12",
+            "entryPrice": 19850,
+            "shares": 331,
+            "nAtEntry": 1509.3635506826904
+          }
+        ],
+        "stopPrice": 16831.27289863462,
+        "nextAddPrice": 20604.681775341345
+      }
+    ],
     "realizedPnl": -15175940,
     "trades": [
       {
