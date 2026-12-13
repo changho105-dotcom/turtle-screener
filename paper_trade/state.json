@@ -1,31 +1,9 @@
 {
   "startDate": "2026-08-07",
-  "dayCount": 46,
+  "dayCount": 47,
   "kr": {
-    "cash": 436747.62628453784,
+    "cash": 2996609.2068376876,
     "positions": [
-      {
-        "ticker": "060250",
-        "name": "NHN KCP",
-        "market": "KOSDAQ",
-        "system": "S1",
-        "units": [
-          {
-            "entryDate": "2026-12-12",
-            "entryPrice": 15110,
-            "shares": 588,
-            "nAtEntry": 849.9711361512924
-          },
-          {
-            "entryDate": "2026-12-12",
-            "entryPrice": 15534.985568075646,
-            "shares": 588,
-            "nAtEntry": 849.9711361512924
-          }
-        ],
-        "stopPrice": 13835.04329577306,
-        "nextAddPrice": 15959.971136151293
-      },
       {
         "ticker": "348340",
         "name": "뉴로메카",
@@ -43,13 +21,35 @@
             "entryPrice": 20604.681775341345,
             "shares": 331,
             "nAtEntry": 1509.3635506826904
+          },
+          {
+            "entryDate": "2026-12-13",
+            "entryPrice": 21359.36355068269,
+            "shares": 331,
+            "nAtEntry": 1509.487611771336
           }
         ],
-        "stopPrice": 17585.954673975964,
-        "nextAddPrice": 21359.36355068269
+        "stopPrice": 18340.38832714002,
+        "nextAddPrice": 22114.10735656836
+      },
+      {
+        "ticker": "160190",
+        "name": "하이젠알앤엠",
+        "market": "KOSDAQ",
+        "system": "S1",
+        "units": [
+          {
+            "entryDate": "2026-12-13",
+            "entryPrice": 30600,
+            "shares": 217,
+            "nAtEntry": 2300.4370302411307
+          }
+        ],
+        "stopPrice": 25999.12593951774,
+        "nextAddPrice": 31750.218515120567
       }
     ],
-    "realizedPnl": -18153501.192049,
+    "realizedPnl": -19902741.790248364,
     "trades": [
       {
         "ticker": "007340",
@@ -180,6 +180,19 @@
         "exitPrice": 71305.31,
         "pnl": -989601.98,
         "shares": 75
+      },
+      {
+        "ticker": "060250",
+        "name": "NHN KCP",
+        "market": "KOSDAQ",
+        "system": "S1",
+        "entryDate": "2026-12-12",
+        "unitsUsed": 2,
+        "avgEntryPrice": 15322.49,
+        "exitDate": "2026-12-13",
+        "exitPrice": 13835.04,
+        "pnl": -1749240.6,
+        "shares": 1176
       }
     ],
     "cutoffActive": false,
