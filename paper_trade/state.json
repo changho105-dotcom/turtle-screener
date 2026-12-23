@@ -1,37 +1,9 @@
 {
   "startDate": "2026-08-07",
-  "dayCount": 56,
+  "dayCount": 57,
   "kr": {
-    "cash": 2996609.2068376876,
+    "cash": 21208614.815687727,
     "positions": [
-      {
-        "ticker": "348340",
-        "name": "뉴로메카",
-        "market": "KOSDAQ",
-        "system": "S1",
-        "units": [
-          {
-            "entryDate": "2026-12-12",
-            "entryPrice": 19850,
-            "shares": 331,
-            "nAtEntry": 1509.3635506826904
-          },
-          {
-            "entryDate": "2026-12-12",
-            "entryPrice": 20604.681775341345,
-            "shares": 331,
-            "nAtEntry": 1509.3635506826904
-          },
-          {
-            "entryDate": "2026-12-13",
-            "entryPrice": 21359.36355068269,
-            "shares": 331,
-            "nAtEntry": 1509.487611771336
-          }
-        ],
-        "stopPrice": 18340.38832714002,
-        "nextAddPrice": 22114.10735656836
-      },
       {
         "ticker": "160190",
         "name": "하이젠알앤엠",
@@ -49,7 +21,7 @@
         "nextAddPrice": 31750.218515120567
       }
     ],
-    "realizedPnl": -19902741.790248364,
+    "realizedPnl": -22151185.18431228,
     "trades": [
       {
         "ticker": "007340",
@@ -193,6 +165,19 @@
         "exitPrice": 13835.04,
         "pnl": -1749240.6,
         "shares": 1176
+      },
+      {
+        "ticker": "348340",
+        "name": "뉴로메카",
+        "market": "KOSDAQ",
+        "system": "S1",
+        "entryDate": "2026-12-12",
+        "unitsUsed": 3,
+        "avgEntryPrice": 20604.68,
+        "exitDate": "2026-12-23",
+        "exitPrice": 18340.39,
+        "pnl": -2248443.39,
+        "shares": 993
       }
     ],
     "cutoffActive": false,
